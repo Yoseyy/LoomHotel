@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Accueil";
+}
+
+<div class="row justify-content-center align-items-center min-vh-75">
+    <div class="col-12 col-md-8 col-lg-6 text-center">
+        <p class="text-primary fw-semibold mb-2">Loom Hotel</p>
+        <h1 class="display-5">Bienvenue</h1>
+        <p class="lead">Vous êtes connecté avec l'adresse <strong>@User.Identity?.Name</strong>.</p>
+        <form asp-controller="Account" asp-action="Logout" method="post">
+            <button type="submit" class="btn btn-outline-primary">Déconnexion</button>
+        </form>
+    </div>
+</div>

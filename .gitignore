@@ -1,0 +1,13 @@
+# Build output
+**/bin/
+**/obj/
+
+# Visual Studio and user-specific files
+.vs/
+**/*.user
+**/*.suo
+
+# Local secrets and environment files
+.env
+.env.*
+secrets*.json
